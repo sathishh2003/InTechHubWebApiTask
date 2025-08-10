@@ -1,0 +1,6 @@
+@InTechHubApiTask_HostAddress = http://localhost:5082
+
+GET {{InTechHubApiTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
